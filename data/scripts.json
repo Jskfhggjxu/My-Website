@@ -184,6 +184,18 @@
       "download": "loadstring(game:HttpGet('https://raw.githubusercontent.com/Jskfhggjxu/My-Script/refs/heads/main/ban_hammer.lua'))()",
       "size": "473.77KB",
       "featured": false
+    },
+    {
+      "id": "16",
+      "title": "maddox lightning cannon",
+      "description": "maddox lightning cannon convert by idk/fe bullet by Tory",
+      "category": "FE Script",
+      "tags": [],
+      "version": "1.0.0",
+      "updated": "2026-10-23",
+      "download": "loadstring(game:HttpGet('https://raw.githubusercontent.com/Jskfhggjxu/My-Script/refs/heads/main/Maddox_LC.lua'))()",
+      "size": "270.61KB",
+      "featured": true
     }
   ]
 }
