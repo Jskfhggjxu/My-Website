@@ -196,6 +196,18 @@
       "download": "loadstring(game:HttpGet('https://raw.githubusercontent.com/Jskfhggjxu/My-Script/refs/heads/main/Maddox_LC.lua'))()",
       "size": "270.61KB",
       "featured": true
+    },
+    {
+      "id": "17",
+      "title": "Fe Revenge Claws v3 modded",
+      "description": "Fe Revenge Claws v3 modded",
+      "category": "FE Script",
+      "tags": [],
+      "version": "1.0.0",
+      "updated": "2026-12-12",
+      "download": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/Jskfhggjxu/My-Script/refs/heads/main/Fe_Revenge_Claws_v3_release.lua\"))()",
+      "size": "200KB",
+      "featured": false
     }
   ]
 }
